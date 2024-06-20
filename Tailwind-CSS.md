@@ -1,4 +1,3 @@
-# Tailwind CSS
 [Official documentation](https://tailwindcss.com/docs/installation)
 
 ## How it works

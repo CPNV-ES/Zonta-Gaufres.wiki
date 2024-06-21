@@ -95,8 +95,7 @@ const columnHeaders = [
 
 # MultipleSelector
 
-Component imported from [shadcn/ui expansions - Multiple Selector](https://shadcnui-expansions.typeart.cc/docs/multiple-selector
-)
+Component imported from [shadcn/ui expansions - Multiple Selector](https://shadcnui-expansions.typeart.cc/docs/multiple-selector)
 
 
 

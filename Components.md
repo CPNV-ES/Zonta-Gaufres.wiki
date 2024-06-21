@@ -97,7 +97,7 @@ const columnHeaders = [
 
 Component imported from [shadcn/ui expansions - Multiple Selector](https://shadcnui-expansions.typeart.cc/docs/multiple-selector)
 
-
+The component has been translated from TS to js/jsx
 
 # Navbar
 
